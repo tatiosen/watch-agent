@@ -1,0 +1,1 @@
+"""Group watch recommendation prototype."""
